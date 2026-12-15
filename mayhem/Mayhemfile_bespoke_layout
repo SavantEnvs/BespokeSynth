@@ -1,0 +1,9 @@
+project: savantenvs/BespokeSynth
+target: bespoke_layout
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bespoke_layout/testsuite
+cmds:
+  - cmd: /mayhem/bespoke_layout
+    libfuzzer: true
+    timeout: 10

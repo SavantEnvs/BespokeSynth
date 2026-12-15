@@ -1,0 +1,25 @@
+{
+   "modules" : [
+      {
+         "name" : "panner",
+         "pan" : 0.0,
+         "position" : [ 9.0, 125.0 ],
+         "target" : "",
+         "type" : "panner"
+      },
+      {
+         "name" : "panner2",
+         "pan" : 0.0,
+         "position" : [ 137.0, 125.0 ],
+         "target" : "",
+         "type" : "panner"
+      },
+      {
+         "name" : "send",
+         "position" : [ 87.0, 41.0 ],
+         "target" : "panner",
+         "target2" : "panner2",
+         "type" : "send"
+      }
+   ]
+}

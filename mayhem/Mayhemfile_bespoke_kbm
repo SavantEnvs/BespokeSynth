@@ -1,0 +1,9 @@
+project: savantenvs/BespokeSynth
+target: bespoke_kbm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bespoke_kbm/testsuite
+cmds:
+  - cmd: /mayhem/bespoke_kbm
+    libfuzzer: true
+    timeout: 5

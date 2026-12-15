@@ -1,0 +1,128 @@
+{
+   "modules" : [
+      {
+         "name" : "gain2",
+         "position" : [ 34.0, 41.0 ],
+         "target" : "send3",
+         "type" : "gain"
+      },
+      {
+         "name" : "gain3",
+         "position" : [ 170.0, 40.0 ],
+         "target" : "send2",
+         "type" : "gain"
+      },
+      {
+         "name" : "gain4",
+         "position" : [ 310.0, 39.0 ],
+         "target" : "send4",
+         "type" : "gain"
+      },
+      {
+         "name" : "gain5",
+         "position" : [ 452.0, 40.0 ],
+         "target" : "send",
+         "type" : "gain"
+      },
+      {
+         "channelfilter" : 0,
+         "connections" : [
+            {
+               "control" : 97,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "gain2~gain"
+            },
+            {
+               "control" : 99,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "gain3~gain"
+            },
+            {
+               "control" : 101,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "gain4~gain"
+            },
+            {
+               "control" : 103,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "gain5~gain"
+            },
+            {
+               "control" : 104,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "send~amount"
+            },
+            {
+               "control" : 102,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "send4~amount"
+            },
+            {
+               "control" : 100,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "send2~amount"
+            },
+            {
+               "control" : 98,
+               "page" : 0,
+               "type" : "control",
+               "uicontrol" : "send3~amount"
+            },
+            {
+               "grid" : "",
+               "gridIndex" : 0
+            }
+         ],
+         "devicein" : "BCF2000",
+         "deviceout" : "BCF2000",
+         "incrementalsliders" : false,
+         "modwheelcc(1or74)" : 1,
+         "name" : "midicontroller7",
+         "negativeedge" : false,
+         "noteoffset" : 0,
+         "outchannel" : 1,
+         "pitchbendrange" : 2.0,
+         "position" : [ 220.0, 194.0 ],
+         "target" : "",
+         "twoway_on_change" : false,
+         "type" : "midicontroller",
+         "usechannelasvoice" : false,
+         "velocitymult" : 1.0
+      },
+      {
+         "name" : "send",
+         "position" : [ 468.0, 120.0 ],
+         "target" : "",
+         "target2" : "",
+         "type" : "send"
+      },
+      {
+         "name" : "send2",
+         "position" : [ 184.0, 118.0 ],
+         "target" : "",
+         "target2" : "",
+         "type" : "send"
+      },
+      {
+         "name" : "send3",
+         "position" : [ 46.0, 119.0 ],
+         "target" : "",
+         "target2" : "",
+         "type" : "send"
+      },
+      {
+         "name" : "send4",
+         "position" : [ 319.0, 116.0 ],
+         "target" : "",
+         "target2" : "",
+         "type" : "send"
+      }
+   ]
+}
